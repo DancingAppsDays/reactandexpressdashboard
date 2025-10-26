@@ -1,0 +1,66 @@
+{
+  "services": [
+    {
+      "name": "Authentication API",
+      "status": 0
+    },
+    {
+      "name": "Contacts API",
+      "status": 1
+    },
+    {
+      "name": "Notification Service",
+      "status": 2
+    },
+    {
+      "name": "User Management Service",
+      "status": 0
+    },
+    {
+      "name": "Payment Gateway",
+      "status": 0
+    },
+    {
+      "name": "Reporting API",
+      "status": 3
+    },
+    {
+      "name": "Search Service",
+      "status": 0
+    },
+    {
+      "name": "Email Delivery API",
+      "status": 1
+    },
+    {
+      "name": "File Storage Service",
+      "status": 0
+    },
+    {
+      "name": "Analytics API",
+      "status": 0
+    },
+    {
+      "name": "SMS Gateway",
+      "status": 2
+    },
+    {
+      "name": "Push Notification Service",
+      "status": 1
+    },
+    {
+      "name": "Billing Service",
+      "status": 0
+    },
+    {
+      "name": "Audit Logging API",
+      "status": 0
+    }
+  ],
+  "statusCodes": {
+    "0": "online",
+    "1": "degraded",
+    "2": "offline",
+    "3": "maintenance"
+  }
+}
