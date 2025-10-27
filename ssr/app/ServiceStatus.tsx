@@ -1,3 +1,6 @@
+import styles from './ServiceStatus.module.css';
+import ServiceCard from './components/ServiceCard';
+
 type Service = {
   id: number;
   name: string;
@@ -11,7 +14,7 @@ async function getServices(): Promise<Service[]> {
   return data.services;
 }
 
-import styles from './ServiceStatus.module.css';
+
 
 export default async function ServiceStatus() {
   let services: Service[] = [];
@@ -39,16 +42,23 @@ function getStatusColor(status: string): string {
   }
 }
   
+
+
   return (
     <div className={styles.serviceStatusContainer}>
       <header className={styles.statusHeader}>
         <h1 className={styles.statusHeaderH1}>Service Status Dashboard (SSR)</h1>
         <p className={styles.lastUpdated}>Data fetched on server</p>
       </header>
+
       <div className={styles.servicesList}>
         {services.map((service) => (
+                    <ServiceCard key={service.id} service={service} />
+/*
           <div key={service.id} className={styles.serviceCard}>
             <div className={styles.serviceInfo}>
+
+
               <span
                 className={styles.statusDot}
                 style={{
@@ -60,7 +70,7 @@ function getStatusColor(status: string): string {
             <span className={`${styles.statusBadge} ${styles[`status${service.status.charAt(0).toUpperCase() + service.status.slice(1)}`]}`}>
               {service.status}
             </span>
-          </div>
+          </div>*/
         ))}
       </div>
     </div>
