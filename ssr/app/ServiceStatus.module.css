@@ -1,0 +1,109 @@
+.serviceStatusContainer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.statusHeader {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.statusHeaderH1 {
+    margin: 0 0 8px 0;
+    color: #333;
+    font-size: 32px;
+}
+
+.lastUpdated {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.servicesList {
+    display: flex;
+    flex-direction: column;
+}
+
+.loading,
+.error {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+}
+
+.loading {
+    color: #666;
+}
+
+.error {
+    color: #f44336;
+    background-color: #ffebee;
+    border-radius: 8px;
+}
+
+.serviceCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    margin: 8px 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+}
+
+.serviceCard:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.serviceInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.statusDot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.serviceName {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+.statusBadge {
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.statusOnline {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.statusDegraded {
+    background-color: #fff3e0;
+    color: #e65100;
+}
+
+.statusOffline {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.statusMaintenance {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
