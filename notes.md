@@ -1,18 +1,12 @@
-npx create-react-app .
-npm install axios
-npm install cors
-npm install @mui/material @emotion/react @emotion/styled
-npm install prop-types --only=dev //--save-dev
 
 
-//start express
+//start express on port 3000
 node app.js
 
-//start react //deprecetated in favcor of ssr
-npm run start
 
 
+//start next //it will switch from port 3000 to 3001
+npm run dev 
 
- npx create-next-app ssr
-//start next
-npm run dev
+
+//navigate to http://localhost:3001
